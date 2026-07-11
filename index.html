@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DILL MAKMUR - Bengkel Motor Profesional Batam</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="brand-logo">
+                    <i class="fas fa-motorcycle"></i>
+                    <span>DILL MAKMUR</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <h1 class="hero-title">Bengkel Motor Terpercaya di Batam</h1>
+                        <p class="hero-subtitle">Layanan profesional dengan teknisi berpengalaman dan spare parts berkualitas</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary-custom" onclick="document.getElementById('kontak').scrollIntoView({behavior: 'smooth'})">Hubungi Kami</button>
+                            <button class="btn btn-secondary-custom" onclick="document.getElementById('tentang').scrollIntoView({behavior: 'smooth'})">Pelajari Lebih</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=500&fit=crop" alt="Bengkel Motor">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave"></div>
+    </section>
+
+    <!-- TENTANG SECTION -->
+    <section id="tentang" class="tentang-section py-5">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Tentang DILL MAKMUR</h2>
+                <p>Kami adalah bengkel motor profesional dengan komitmen memberikan layanan terbaik</p>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-6" data-aos="fade-right">
+                    <img src="images/tentang-bengkel.jpg" alt="Tentang Kami - Interior Bengkel" class="img-fluid rounded">
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <h3 class="mb-4">Pengalaman Lebih dari 10 Tahun</h3>
+                    <p class="text-muted mb-3">DILL MAKMUR telah melayani ribuan pelanggan setia di seluruh Batam dengan dedikasi penuh terhadap kualitas dan kepuasan pelanggan.</p>
+                    <ul class="tentang-list">
+                        <li><i class="fas fa-check-circle"></i> Teknisi bersertifikat dan berpengalaman</li>
+                        <li><i class="fas fa-check-circle"></i> Spare parts original dan bergaransi</li>
+                        <li><i class="fas fa-check-circle"></i> Peralatan workshop modern</li>
+                        <li><i class="fas fa-check-circle"></i> Garansi layanan profesional</li>
+                    </ul>
+                    <div class="tentang-stats mt-5">
+                        <div class="stat-item">
+                            <h4>1000+</h4>
+                            <p>Pelanggan Puas</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>10+</h4>
+                            <p>Tahun Pengalaman</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>24/7</h4>
+                            <p>Layanan Darurat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LAYANAN SECTION -->
+    <section id="layanan" class="layanan-section py-5">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Layanan Kami</h2>
+                <p>Berbagai layanan bengkel motor berkualitas tinggi untuk semua jenis kendaraan</p>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-droplet"></i></div>
+                        <h5>Ganti Oli & Filter</h5>
+                        <p>Pelayanan ganti oli berkualitas dengan spare parts original untuk performa optimal</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-cog"></i></div>
+                        <h5>Servis Mesin</h5>
+                        <p>Perbaikan dan overhaul mesin dengan teknisi profesional menggunakan peralatan modern</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-wrench"></i></div>
+                        <h5>Perbaikan Umum</h5>
+                        <p>Perbaikan berbagai komponen motor dengan hasil yang memuaskan dan terpercaya</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-sync"></i></div>
+                        <h5>Servis Berkala</h5>
+                        <p>Paket servis rutin untuk menjaga performa motor Anda tetap prima</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-spray-can"></i></div>
+                        <h5>Cat & Penampilan</h5>
+                        <p>Pengecatan profesional dan perawatan penampilan motor dengan hasil rapi</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-motorcycle"></i></div>
+                        <h5>Modifikasi Motor</h5>
+                        <p>Konsultasi dan layanan modifikasi motor sesuai keinginan Anda</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI SECTION -->
+    <section id="galeri" class="galeri-section py-5">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Galeri Pekerjaan Kami</h2>
+                <p>Hasil pekerjaan profesional dari teknisi berpengalaman DILL MAKMUR</p>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up">
+                    <div class="galeri-item">
+                        <img src="images/galeri-1-toko-malam.jpg" alt="Galeri 1 - Toko Malam">
+                        <div class="galeri-overlay">
+                            <h6>Toko Malam</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="galeri-item">
+                        <img src="images/galeri-2-toko-siang.jpg" alt="Galeri 2 - Toko Siang">
+                        <div class="galeri-overlay">
+                            <h6>Toko Siang</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="galeri-item">
+                        <img src="images/galeri-3-service-motor.jpg" alt="Galeri 3 - Service Motor">
+                        <div class="galeri-overlay">
+                            <h6>Service Motor</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up">
+                    <div class="galeri-item">
+                        <img src="images/galeri-4-perbaikan.jpg" alt="Galeri 4 - Perbaikan">
+                        <div class="galeri-overlay">
+                            <h6>Perbaikan Profesional</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="galeri-item">
+                        <img src="images/galeri-5-teknisi.jpg" alt="Galeri 5 - Teknisi Bekerja">
+                        <div class="galeri-overlay">
+                            <h6>Teknisi Profesional</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="galeri-item">
+                        <img src="images/galeri-6-interior-toko.jpg" alt="Galeri 6 - Interior Toko">
+                        <div class="galeri-overlay">
+                            <h6>Interior Toko</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI SECTION -->
+    <section id="testimoni" class="testimoni-section py-5">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Testimoni Pelanggan</h2>
+                <p>Kepuasan pelanggan adalah prioritas utama kami</p>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up">
+                    <div class="testimoni-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimoni-text">"Pelayanan sangat memuaskan! Teknisinya profesional dan hasil kerjanya rapih. Motor saya jadi seperti baru!"</p>
+                        <div class="testimoni-author">
+                            <h6>Budi Santoso</h6>
+                            <small>Pengguna Motor</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimoni-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimoni-text">"Harga bersaing, kualitas terjamin. Saya sudah rutin service di sini selama 3 tahun, sangat puas!"</p>
+                        <div class="testimoni-author">
+                            <h6>Siti Nurhaliza</h6>
+                            <small>Pelanggan Setia</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimoni-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimoni-text">"Tempat yang nyaman dan staf yang ramah. Pekerjaan dikerjakan dengan detail dan profesional!"</p>
+                        <div class="testimoni-author">
+                            <h6>Ahmad Wijaya</h6>
+                            <small>Pengendara Motor</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK SECTION -->
+    <section id="kontak" class="kontak-section py-5">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Hubungi Kami</h2>
+                <p>Siap membantu Anda dengan pertanyaan apapun tentang layanan kami</p>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="info-box">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h6>Lokasi</h6>
+                                <p>Mandalay Blok B No. 6<br>Batam, Kepulauan Riau</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h6>Telepon</h6>
+                                <p><a href="tel:+6287870032231">0878-7003-2231</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h6>Email</h6>
+                                <p><a href="mailto:ceoemas5@gmail.com">ceoemas5@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h6>Jam Operasional</h6>
+                                <p>Senin - Minggu<br>08:00 - 18:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <form id="contactForm" class="kontak-form">
+                        <div class="mb-3">
+                            <input type="text" id="nama" class="form-control" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" id="email" class="form-control" placeholder="Email Anda" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" id="telepon" class="form-control" placeholder="Nomor Telepon" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea id="pesan" class="form-control" rows="5" placeholder="Pesan Anda" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom w-100">Kirim Pesan</button>
+                        <div id="statusMessage" class="mt-3"></div>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-12" data-aos="fade-up">
+                    <div class="maps-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.491!2d103.9575!3d1.0422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d6db6789abcdef%3A0x1234567890abcdef!2sDILL%20MAKMUR!5e0!3m2!1sid!2sid!4v1720610000000" width="100%" height="400" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h6>DILL MAKMUR</h6>
+                    <p class="text-muted small">Bengkel motor profesional dengan layanan terpercaya di Batam.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6>Link Cepat</h6>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Beranda</a></li>
+                        <li><a href="#tentang">Tentang</a></li>
+                        <li><a href="#layanan">Layanan</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6>Layanan</h6>
+                    <ul class="footer-links">
+                        <li><a href="#layanan">Ganti Oli & Filter</a></li>
+                        <li><a href="#layanan">Servis Mesin</a></li>
+                        <li><a href="#layanan">Perbaikan Umum</a></li>
+                        <li><a href="#layanan">Modifikasi Motor</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6>Ikuti Kami</h6>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="text-muted small">© 2024 DILL MAKMUR. Semua hak dilindungi. Dibuat dengan ❤️ untuk pelanggan setia kami.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
